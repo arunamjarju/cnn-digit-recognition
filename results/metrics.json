@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "epochs_per_trial": 40,
+  "split_sizes": {
+    "train": 1077,
+    "validation": 360,
+    "test": 360
+  },
+  "trials": [
+    {
+      "filters": 6,
+      "best_epoch": 37,
+      "validation_accuracy": 0.9555555555555556
+    },
+    {
+      "filters": 12,
+      "best_epoch": 40,
+      "validation_accuracy": 0.9583333333333334
+    },
+    {
+      "filters": 24,
+      "best_epoch": 36,
+      "validation_accuracy": 0.9583333333333334
+    }
+  ],
+  "selected_filters": 12,
+  "test_accuracy": {
+    "logistic_regression": 0.9555555555555556,
+    "cnn": 0.9388888888888889
+  },
+  "cnn_test_errors": 22
+}
